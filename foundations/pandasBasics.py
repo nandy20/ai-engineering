@@ -19,29 +19,34 @@ mydict = {"Name":['Nandhini','Charlie','Alice','Bob'],'Age':[27,25,30,40]}
 # #      Alice        30
 
 df = pd.DataFrame(mydict, index=['emp1','emp2','emp3','emp4'])
-# print(df)
+print(df)
 
-# print(df['Name'])
-#print(df.loc['emp1'])
+############ access ###################
+print(df['Name'])
+print(df.loc['emp1'])
+print(df['Name'].loc['emp1'])
+print(df.loc[['emp1'],['Name']])
+
 
 ################### Concat ##########################
-# new_df = pd.DataFrame({"Name":['Ram'],'Age':[27]}, index=['emp5'])
+new_df = pd.DataFrame({"Name":['Ram'],'Age':[27]}, index=['emp5'])
 
-# df = pd.concat([df,new_df])
+df = pd.concat([df,new_df])
 
-# print(df)
+print(df)
 
 ################### import from csv ########################
 
-# data_set = pd.read_csv('employees_messy.csv', index_col="employee_id")
+data_set = pd.read_csv('employees_messy.csv', index_col='employee_id')
+print(data_set)
 
-# # print(data_set.to_string())
+print(data_set.to_string())
 
-# print(data_set.loc[178:194:2])
+print(data_set.loc[178:194:2])
 
-# # filtered_data = data_set[(data_set['age']>30)]
-# # print(len(filtered_data))
-# # filtered_data = data_set[(data_set['age']>30) | (data_set['department']=='HR')]
-# # print(len(filtered_data))
+filtered_data = data_set[(data_set['age']>30)]
+print(len(filtered_data))
+filtered_data = data_set[(data_set['age']>30) | (data_set['department']=='HR')]
+print(len(filtered_data))
 
 

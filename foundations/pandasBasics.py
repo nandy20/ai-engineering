@@ -37,7 +37,7 @@ print(df)
 
 ################### import from csv ########################
 
-data_set = pd.read_csv('employees_messy.csv', index_col='employee_id')
+data_set = pd.read_csv('data_set/employees_messy.csv', index_col='employee_id')
 print(data_set)
 
 print(data_set.to_string())

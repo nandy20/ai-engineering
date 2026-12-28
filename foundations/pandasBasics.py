@@ -48,5 +48,6 @@ filtered_data = data_set[(data_set['age']>30)]
 print(len(filtered_data))
 filtered_data = data_set[(data_set['age']>30) | (data_set['department']=='HR')]
 print(len(filtered_data))
+print(filtered_data)
 
 
